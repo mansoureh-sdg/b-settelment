@@ -1,0 +1,8 @@
+# Run without a RocketMQ broker: settlements are logged and applied in-process.
+spring:
+  autoconfigure:
+    exclude: org.apache.rocketmq.spring.autoconfigure.RocketMQAutoConfiguration
+
+app:
+  rocketmq:
+    enabled: false
